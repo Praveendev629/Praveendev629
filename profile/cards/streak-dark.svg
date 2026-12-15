@@ -89,7 +89,7 @@
       <g class="fade-step" style="animation-delay:0.25s">
         <rect x="916" y="84" width="328" height="58" rx="10" fill="#0D0A14" stroke="#2E1A47" stroke-width="1"/>
         <text x="932" y="107" font-size="12" class="muted">Total contributions</text>
-        <text x="932" y="129" font-size="18" font-weight="700" fill="#A855F7">596</text>
+        <text x="932" y="129" font-size="18" font-weight="700" fill="#A855F7">597</text>
         <text x="1228" y="127" text-anchor="end" font-size="12" class="muted">Last 52 weeks</text>
       </g>
     
