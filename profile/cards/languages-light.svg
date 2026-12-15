@@ -79,7 +79,7 @@
       <g class="fade-step" style="animation-delay:0.30s">
         <rect x="362" y="136" width="16" height="16" rx="4" fill="#9333EA"/>
         <text x="388" y="149" font-size="15" font-weight="700" class="txt">JavaScript</text>
-        <text x="594" y="149" text-anchor="end" font-size="15" class="muted">25%</text>
+        <text x="594" y="149" text-anchor="end" font-size="15" class="muted">28%</text>
       </g>
     
       <g class="fade-step" style="animation-delay:0.40s">
@@ -97,7 +97,7 @@
       <g class="fade-step" style="animation-delay:0.60s">
         <rect x="362" y="268" width="16" height="16" rx="4" fill="#C084FC"/>
         <text x="388" y="281" font-size="15" font-weight="700" class="txt">Python</text>
-        <text x="594" y="281" text-anchor="end" font-size="15" class="muted">3%</text>
+        <text x="594" y="281" text-anchor="end" font-size="15" class="muted">4%</text>
       </g>
     
   

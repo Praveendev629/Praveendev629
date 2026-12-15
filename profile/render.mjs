@@ -483,7 +483,7 @@ async function renderAboutCard(config, mode, font400, font700) {
 
 async function renderStackCard(config, mode, font400, font700) {
   const t = config.theme[mode];
-  const items = config.stack.slice(0, 16);
+  const items = config.stack.slice(0, 24);
   const cols = 8;
   const rowsCount = Math.ceil(items.length / cols);
   const tileW = 138;
@@ -501,18 +501,20 @@ async function renderStackCard(config, mode, font400, font700) {
     const row = Math.floor(i / cols);
     const x = startX + col * (tileW + gapX);
     const y = startY + row * (tileH + gapY);
-    const delay = (0.08 + (col * 0.06 + row * 0.14)).toFixed(2);
+    const delay = (0.08 + (col * 0.05 + row * 0.12)).toFixed(2);
     const iconColor = iconColors[(i + row) % iconColors.length];
     const tileBorder = i % 2 === 0 ? t.border : '#4A1828';
     const iconSvg = getSolidIconSvg(tool.icon, 40, iconColor);
 
     return `
-      <g class="tile-pop" style="animation-delay:${delay}s" transform="translate(${x}, ${y})">
-        <rect width="${tileW}" height="${tileH}" rx="12" fill="${t.surface}" stroke="${tileBorder}" stroke-width="1.2"/>
-        <g transform="translate(${(tileW - 40) / 2}, 22)">
-          ${iconSvg}
+      <g transform="translate(${x}, ${y})">
+        <g class="tile-pop" style="animation-delay:${delay}s">
+          <rect width="${tileW}" height="${tileH}" rx="12" fill="${t.surface}" stroke="${tileBorder}" stroke-width="1.2"/>
+          <g transform="translate(${(tileW - 40) / 2}, 22)">
+            ${iconSvg}
+          </g>
+          <text x="${tileW / 2}" y="98" text-anchor="middle" font-size="13" font-weight="700" class="txt">${esc(tool.name)}</text>
         </g>
-        <text x="${tileW / 2}" y="98" text-anchor="middle" font-size="13" font-weight="700" class="txt">${esc(tool.name)}</text>
       </g>
     `;
   });
