@@ -1,0 +1,123 @@
+{
+  "username": "Praveendev629",
+  "header": {
+    "name": "PRAVEEN",
+    "role": "Full stack developer building fast, modern web apps",
+    "location": "India",
+    "avatar": "profile/avatar.jpg",
+    "avatarCrop": {
+      "scale": 1.0,
+      "offsetX": 0,
+      "offsetY": -0.04
+    }
+  },
+  "about": [
+    {
+      "message": "shipping web apps & interactive full-stack tools",
+      "date": "today",
+      "ref": "HEAD -> main"
+    },
+    {
+      "message": "building TypeScript interfaces & media experiences",
+      "date": "this week"
+    },
+    {
+      "message": "shipped messmanagement, smart-billing & muzix",
+      "date": "last month"
+    },
+    {
+      "message": "init: started building & shipping on GitHub",
+      "date": "Dec 2024"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Python", "icon": "python" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Figma", "icon": "figma" }
+  ],
+  "projects": [
+    {
+      "name": "messmanagement",
+      "url": "https://github.com/Praveendev629/messmanagement",
+      "description": "Streamlined mess and meal management system built with TypeScript.",
+      "language": "TypeScript",
+      "tags": ["TypeScript", "Web App", "Management"]
+    },
+    {
+      "name": "smart-billing",
+      "url": "https://github.com/Praveendev629/smart-billing",
+      "description": "Smart billing and invoice workflow automation built in JavaScript.",
+      "language": "JavaScript",
+      "tags": ["JavaScript", "Billing", "Automation"]
+    },
+    {
+      "name": "muzix",
+      "url": "https://github.com/Praveendev629/muzix",
+      "description": "Modern online music streaming and playlist experience.",
+      "language": "TypeScript",
+      "tags": ["TypeScript", "Music", "Streaming"]
+    },
+    {
+      "name": "psmoviz-hub",
+      "url": "https://github.com/Praveendev629/psmoviz-hub",
+      "description": "Movie discovery and entertainment hub with responsive UI.",
+      "language": "TypeScript",
+      "tags": ["TypeScript", "Media", "Frontend"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@Praveendev629",
+      "url": "https://github.com/Praveendev629",
+      "icon": "github"
+    },
+    {
+      "label": "Repositories",
+      "handle": "Public Repos",
+      "url": "https://github.com/Praveendev629?tab=repositories",
+      "icon": "git"
+    },
+    {
+      "label": "Featured",
+      "handle": "messmanagement",
+      "url": "https://github.com/Praveendev629/messmanagement",
+      "icon": "typescript"
+    },
+    {
+      "label": "Stars",
+      "handle": "Starred Repos",
+      "url": "https://github.com/Praveendev629?tab=stars",
+      "icon": "sparkles"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
