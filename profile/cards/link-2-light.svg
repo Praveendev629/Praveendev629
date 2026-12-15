@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="96" viewBox="0 0 300 96" role="img">
   <defs>
-    
     <style>
       
     @font-face {
@@ -20,10 +19,9 @@
       text {
         font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       }
-      .card-bg { fill: #FBF3EC; stroke: #EAD3CC; stroke-width: 1.5; }
-      .txt { fill: #1E0B0C; }
-      .muted { fill: #7A5E5A; }
-      .accent { fill: #E1141A; }
+      .card-bg { fill: #050507; stroke: #3B1E5C; stroke-width: 1.5; }
+      .txt { fill: #FFFFFF; }
+      .muted { fill: #A99BC8; }
       .sq-pop {
         opacity: 1;
         transform: scale(1);
@@ -32,21 +30,21 @@
         animation: sqPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
       }
       @keyframes sqPop {
-        0% { opacity: 0; transform: scale(0.25); }
+        0% { opacity: 0; transform: scale(0.45); }
         6% { opacity: 1; transform: scale(1); }
-        76% { opacity: 1; transform: scale(1); }
-        86% { opacity: 0; transform: scale(0.25); }
-        100% { opacity: 0; transform: scale(0.25); }
+        82% { opacity: 1; transform: scale(1); }
+        91% { opacity: 0; transform: scale(0.45); }
+        100% { opacity: 0; transform: scale(0.45); }
       }
       .fade-step {
         opacity: 1;
-        animation: fadeStep 12s ease-out infinite both;
+        animation: fadeStep 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
       }
       @keyframes fadeStep {
         0% { opacity: 0; transform: translateY(6px); }
         6% { opacity: 1; transform: translateY(0); }
-        76% { opacity: 1; transform: translateY(0); }
-        86% { opacity: 0; transform: translateY(-4px); }
+        82% { opacity: 1; transform: translateY(0); }
+        91% { opacity: 0; transform: translateY(-4px); }
         100% { opacity: 0; transform: translateY(-4px); }
       }
       
@@ -55,25 +53,24 @@
           animation: none !important;
           transition: none !important;
         }
-        .sq-pop, .fade-step, .line-draw, .drop-block, .streak-hi, .sheen-bar {
+        .sq-pop, .fade-step, .line-draw, .drop-block, .streak-hi, .tile-pop, .name-sq {
           opacity: 1 !important;
           transform: none !important;
           stroke-dashoffset: 0 !important;
         }
-        .sheen-bar { opacity: 0 !important; }
       }
     </style>
   </defs>
   <rect class="card-bg" x="1" y="1" width="298" height="94" rx="16"/>
   
-    <g class="fade-step" style="animation-delay:0.22s">
-      <rect x="20" y="22" width="52" height="52" rx="12" fill="#F1E2DD" fill-opacity="0.5" stroke="#EAD3CC" stroke-width="1"/>
+    <g class="fade-step" style="animation-delay:0.18s">
+      <rect x="20" y="22" width="52" height="52" rx="12" fill="#0D0A14" stroke="#3B1E5C" stroke-width="1"/>
       <g transform="translate(33, 35)">
-        <svg viewBox="0 0 24 24" width="26" height="26" fill="#F03C2E"><path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z"/></svg>
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="#A855F7"><path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z"/></svg>
       </g>
       <text x="86" y="44" font-size="16" font-weight="700" class="txt">Repositories</text>
-      <text x="86" y="66" font-size="13" class="muted">Public Repos</text>
-      <rect class="sq-pop" style="animation-delay:0.37s" x="266" y="42" width="12" height="12" rx="3" fill="#E1141A"/>
+      <text x="86" y="66" font-size="13" class="muted">45 Public Repos</text>
+      <rect class="sq-pop" style="animation-delay:0.30s" x="266" y="42" width="12" height="12" rx="3" fill="#A855F7"/>
     </g>
   
 </svg>

@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="630" height="216" viewBox="0 0 630 216" role="img">
   <defs>
-    
     <style>
       
     @font-face {
@@ -20,10 +19,9 @@
       text {
         font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       }
-      .card-bg { fill: #140A0B; stroke: #2E1A1C; stroke-width: 1.5; }
-      .txt { fill: #FBF3EC; }
-      .muted { fill: #A98F8B; }
-      .accent { fill: #E1141A; }
+      .card-bg { fill: #050507; stroke: #2E1A47; stroke-width: 1.5; }
+      .txt { fill: #FFFFFF; }
+      .muted { fill: #A99BC8; }
       .sq-pop {
         opacity: 1;
         transform: scale(1);
@@ -32,21 +30,21 @@
         animation: sqPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
       }
       @keyframes sqPop {
-        0% { opacity: 0; transform: scale(0.25); }
+        0% { opacity: 0; transform: scale(0.45); }
         6% { opacity: 1; transform: scale(1); }
-        76% { opacity: 1; transform: scale(1); }
-        86% { opacity: 0; transform: scale(0.25); }
-        100% { opacity: 0; transform: scale(0.25); }
+        82% { opacity: 1; transform: scale(1); }
+        91% { opacity: 0; transform: scale(0.45); }
+        100% { opacity: 0; transform: scale(0.45); }
       }
       .fade-step {
         opacity: 1;
-        animation: fadeStep 12s ease-out infinite both;
+        animation: fadeStep 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
       }
       @keyframes fadeStep {
         0% { opacity: 0; transform: translateY(6px); }
         6% { opacity: 1; transform: translateY(0); }
-        76% { opacity: 1; transform: translateY(0); }
-        86% { opacity: 0; transform: translateY(-4px); }
+        82% { opacity: 1; transform: translateY(0); }
+        91% { opacity: 0; transform: translateY(-4px); }
         100% { opacity: 0; transform: translateY(-4px); }
       }
       
@@ -55,38 +53,37 @@
           animation: none !important;
           transition: none !important;
         }
-        .sq-pop, .fade-step, .line-draw, .drop-block, .streak-hi, .sheen-bar {
+        .sq-pop, .fade-step, .line-draw, .drop-block, .streak-hi, .tile-pop, .name-sq {
           opacity: 1 !important;
           transform: none !important;
           stroke-dashoffset: 0 !important;
         }
-        .sheen-bar { opacity: 0 !important; }
       }
     </style>
   </defs>
   <rect class="card-bg" x="1" y="1" width="628" height="214" rx="16"/>
   
-    <g class="fade-step" style="animation-delay:0.29s">
-      <rect x="28" y="28" width="12" height="12" rx="3" fill="#E1141A"/>
-      <text x="50" y="39" font-size="18" font-weight="700" class="txt">smart-billing</text>
-      <rect class="sq-pop" style="animation-delay:0.35s" x="594" y="28" width="11" height="11" rx="2.5" fill="#FF5A5E"/><rect class="sq-pop" style="animation-delay:0.43s" x="578" y="28" width="11" height="11" rx="2.5" fill="#E1141A"/><rect class="sq-pop" style="animation-delay:0.51s" x="562" y="28" width="11" height="11" rx="2.5" fill="#9A1218"/><rect class="sq-pop" style="animation-delay:0.59s" x="546" y="28" width="11" height="11" rx="2.5" fill="#FF5A5E"/><rect class="sq-pop" style="animation-delay:0.67s" x="530" y="28" width="11" height="11" rx="2.5" fill="#E1141A"/>
-      <text x="28" y="82" font-size="15" class="muted">Smart billing and invoice workflow automation built in</text><text x="28" y="108" font-size="15" class="muted">JavaScript.</text>
-      <circle cx="34" cy="171" r="6" fill="#F7DF1E"/>
+    <g class="fade-step" style="animation-delay:0.24s">
+      <rect x="28" y="28" width="12" height="12" rx="3" fill="#A855F7"/>
+      <text x="50" y="39" font-size="18" font-weight="700" class="txt">soul-of-medico-ai</text>
+      <rect class="sq-pop" style="animation-delay:0.27s" x="594" y="28" width="11" height="11" rx="2.5" fill="#FF1E2D"/><rect class="sq-pop" style="animation-delay:0.33s" x="578" y="28" width="11" height="11" rx="2.5" fill="#DC2626"/><rect class="sq-pop" style="animation-delay:0.39s" x="562" y="28" width="11" height="11" rx="2.5" fill="#7C3AED"/><rect class="sq-pop" style="animation-delay:0.45s" x="546" y="28" width="11" height="11" rx="2.5" fill="#4C1D95"/><rect class="sq-pop" style="animation-delay:0.51s" x="530" y="28" width="11" height="11" rx="2.5" fill="#FF1E2D"/>
+      <text x="28" y="82" font-size="15" class="muted">Free intelligent NEET mentor powered by React, Express &amp;</text><text x="28" y="108" font-size="15" class="muted">Llama 3.1.</text>
+      <circle cx="34" cy="171" r="6" fill="#FF1E2D"/>
       <text x="48" y="176" font-size="14" font-weight="700" class="txt">JavaScript</text>
       
       <g transform="translate(160, 158)">
-        <rect width="104" height="26" rx="6" fill="#24100F" fill-opacity="0.55" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="52" y="17" text-anchor="middle" font-size="12" class="muted">JavaScript</text>
+        <rect width="63" height="26" rx="6" fill="#0D0A14" stroke="#2E1A47" stroke-width="1"/>
+        <text x="31.5" y="17" text-anchor="middle" font-size="12" fill="#A99BC8">React</text>
       </g>
     
-      <g transform="translate(274, 158)">
-        <rect width="79.39999999999999" height="26" rx="6" fill="#24100F" fill-opacity="0.55" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="39.699999999999996" y="17" text-anchor="middle" font-size="12" class="muted">Billing</text>
+      <g transform="translate(233, 158)">
+        <rect width="79.39999999999999" height="26" rx="6" fill="#0D0A14" stroke="#2E1A47" stroke-width="1"/>
+        <text x="39.699999999999996" y="17" text-anchor="middle" font-size="12" fill="#A99BC8">Express</text>
       </g>
     
-      <g transform="translate(363.4, 158)">
-        <rect width="104" height="26" rx="6" fill="#24100F" fill-opacity="0.55" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="52" y="17" text-anchor="middle" font-size="12" class="muted">Automation</text>
+      <g transform="translate(322.4, 158)">
+        <rect width="95.8" height="26" rx="6" fill="#0D0A14" stroke="#2E1A47" stroke-width="1"/>
+        <text x="47.9" y="17" text-anchor="middle" font-size="12" fill="#A99BC8">Llama 3.1</text>
       </g>
     
     </g>

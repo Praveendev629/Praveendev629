@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="630" height="410" viewBox="0 0 630 410" role="img">
   <defs>
-    
     <style>
       
     @font-face {
@@ -20,10 +19,9 @@
       text {
         font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       }
-      .card-bg { fill: #140A0B; stroke: #2E1A1C; stroke-width: 1.5; }
-      .txt { fill: #FBF3EC; }
-      .muted { fill: #A98F8B; }
-      .accent { fill: #E1141A; }
+      .card-bg { fill: #050507; stroke: #2E1A47; stroke-width: 1.5; }
+      .txt { fill: #FFFFFF; }
+      .muted { fill: #A99BC8; }
       .sq-pop {
         opacity: 1;
         transform: scale(1);
@@ -32,21 +30,21 @@
         animation: sqPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
       }
       @keyframes sqPop {
-        0% { opacity: 0; transform: scale(0.25); }
+        0% { opacity: 0; transform: scale(0.45); }
         6% { opacity: 1; transform: scale(1); }
-        76% { opacity: 1; transform: scale(1); }
-        86% { opacity: 0; transform: scale(0.25); }
-        100% { opacity: 0; transform: scale(0.25); }
+        82% { opacity: 1; transform: scale(1); }
+        91% { opacity: 0; transform: scale(0.45); }
+        100% { opacity: 0; transform: scale(0.45); }
       }
       .fade-step {
         opacity: 1;
-        animation: fadeStep 12s ease-out infinite both;
+        animation: fadeStep 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
       }
       @keyframes fadeStep {
         0% { opacity: 0; transform: translateY(6px); }
         6% { opacity: 1; transform: translateY(0); }
-        76% { opacity: 1; transform: translateY(0); }
-        86% { opacity: 0; transform: translateY(-4px); }
+        82% { opacity: 1; transform: translateY(0); }
+        91% { opacity: 0; transform: translateY(-4px); }
         100% { opacity: 0; transform: translateY(-4px); }
       }
       
@@ -54,11 +52,11 @@
       animation: dropIn 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     }
     @keyframes dropIn {
-      0% { opacity: 0; transform: translateY(-28px); }
+      0% { opacity: 0; transform: translateY(-22px); }
       7% { opacity: 1; transform: translateY(0); }
-      76% { opacity: 1; transform: translateY(0); }
-      86% { opacity: 0; transform: translateY(10px); }
-      100% { opacity: 0; transform: translateY(10px); }
+      82% { opacity: 1; transform: translateY(0); }
+      91% { opacity: 0; transform: translateY(8px); }
+      100% { opacity: 0; transform: translateY(8px); }
     }
   
       @media (prefers-reduced-motion: reduce) {
@@ -66,43 +64,41 @@
           animation: none !important;
           transition: none !important;
         }
-        .sq-pop, .fade-step, .line-draw, .drop-block, .streak-hi, .sheen-bar {
+        .sq-pop, .fade-step, .line-draw, .drop-block, .streak-hi, .tile-pop, .name-sq {
           opacity: 1 !important;
           transform: none !important;
           stroke-dashoffset: 0 !important;
         }
-        .sheen-bar { opacity: 0 !important; }
       }
     </style>
   </defs>
   <rect class="card-bg" x="1" y="1" width="628" height="408" rx="16"/>
   
     
-    <rect x="30" y="29" width="10" height="10" rx="2.5" fill="#E1141A"/>
+    <rect x="30" y="29" width="10" height="10" rx="2.5" fill="#FF1E2D"/>
     <text x="50" y="39" font-size="16" font-weight="700" class="txt">stats</text>
-    <text x="118" y="39" font-size="14" class="muted">gh api user</text>
-    
+    <text x="118" y="39" font-size="14" fill="#A855F7">gh api user</text>
   
-    <line x1="36" y1="346" x2="594" y2="346" stroke="#2E1A1C" stroke-width="1"/>
+    <line x1="36" y1="346" x2="594" y2="346" stroke="#2E1A47" stroke-width="1"/>
     
-      <rect class="drop-block" style="animation-delay:0.15s" x="55" y="322" width="58" height="15" rx="4" fill="#5A0D12"/><rect class="drop-block" style="animation-delay:0.21s" x="55" y="302" width="58" height="15" rx="4" fill="#5A0D12"/><rect class="drop-block" style="animation-delay:0.27s" x="55" y="282" width="58" height="15" rx="4" fill="#5A0D12"/><rect class="drop-block" style="animation-delay:0.33s" x="55" y="262" width="58" height="15" rx="4" fill="#9A1218"/><rect class="drop-block" style="animation-delay:0.39s" x="55" y="242" width="58" height="15" rx="4" fill="#9A1218"/><rect class="drop-block" style="animation-delay:0.45s" x="55" y="222" width="58" height="15" rx="4" fill="#9A1218"/><rect class="drop-block" style="animation-delay:0.51s" x="55" y="202" width="58" height="15" rx="4" fill="#E1141A"/><rect class="drop-block" style="animation-delay:0.57s" x="55" y="182" width="58" height="15" rx="4" fill="#E1141A"/><rect class="drop-block" style="animation-delay:0.63s" x="55" y="162" width="58" height="15" rx="4" fill="#E1141A"/><rect class="drop-block" style="animation-delay:0.69s" x="55" y="142" width="58" height="15" rx="4" fill="#FF5A5E"/><rect class="drop-block" style="animation-delay:0.75s" x="55" y="122" width="58" height="15" rx="4" fill="#FF5A5E"/><rect class="drop-block" style="animation-delay:0.81s" x="55" y="102" width="58" height="15" rx="4" fill="#FF5A5E"/>
-      <text class="fade-step txt" style="animation-delay:0.90s" x="84" y="92" text-anchor="middle" font-size="16" font-weight="700">549</text>
-      <text x="84" y="368" text-anchor="middle" font-size="13" class="muted">Commits</text>
+      <rect class="drop-block" style="animation-delay:0.12s" x="55" y="322" width="58" height="15" rx="4" fill="#4C1D95"/><rect class="drop-block" style="animation-delay:0.17s" x="55" y="302" width="58" height="15" rx="4" fill="#4C1D95"/><rect class="drop-block" style="animation-delay:0.22s" x="55" y="282" width="58" height="15" rx="4" fill="#4C1D95"/><rect class="drop-block" style="animation-delay:0.27s" x="55" y="262" width="58" height="15" rx="4" fill="#7C3AED"/><rect class="drop-block" style="animation-delay:0.32s" x="55" y="242" width="58" height="15" rx="4" fill="#7C3AED"/><rect class="drop-block" style="animation-delay:0.37s" x="55" y="222" width="58" height="15" rx="4" fill="#7C3AED"/><rect class="drop-block" style="animation-delay:0.42s" x="55" y="202" width="58" height="15" rx="4" fill="#DC2626"/><rect class="drop-block" style="animation-delay:0.47s" x="55" y="182" width="58" height="15" rx="4" fill="#DC2626"/><rect class="drop-block" style="animation-delay:0.52s" x="55" y="162" width="58" height="15" rx="4" fill="#DC2626"/><rect class="drop-block" style="animation-delay:0.57s" x="55" y="142" width="58" height="15" rx="4" fill="#FF1E2D"/><rect class="drop-block" style="animation-delay:0.62s" x="55" y="122" width="58" height="15" rx="4" fill="#FF1E2D"/><rect class="drop-block" style="animation-delay:0.67s" x="55" y="102" width="58" height="15" rx="4" fill="#FF1E2D"/>
+      <text class="fade-step txt" style="animation-delay:0.79s" x="84" y="92" text-anchor="middle" font-size="16" font-weight="700">595</text>
+      <text x="84" y="368" text-anchor="middle" font-size="13" class="muted">Contribs</text>
     
-      <rect class="drop-block" style="animation-delay:0.29s" x="159" y="322" width="58" height="15" rx="4" fill="#5A0D12"/>
-      <text class="fade-step txt" style="animation-delay:0.49s" x="188" y="312" text-anchor="middle" font-size="16" font-weight="700">1</text>
+      <rect class="drop-block" style="animation-delay:0.24s" x="159" y="322" width="58" height="15" rx="4" fill="#4C1D95"/>
+      <text class="fade-step txt" style="animation-delay:0.41s" x="188" y="312" text-anchor="middle" font-size="16" font-weight="700">1</text>
       <text x="188" y="368" text-anchor="middle" font-size="13" class="muted">PRs</text>
     
-      <rect class="drop-block" style="animation-delay:0.43s" x="263" y="322" width="58" height="15" rx="4" fill="#5A0D12"/>
-      <text class="fade-step txt" style="animation-delay:0.63s" x="292" y="312" text-anchor="middle" font-size="16" font-weight="700">0</text>
+      <rect class="drop-block" style="animation-delay:0.36s" x="263" y="322" width="58" height="15" rx="4" fill="#4C1D95"/>
+      <text class="fade-step txt" style="animation-delay:0.54s" x="292" y="312" text-anchor="middle" font-size="16" font-weight="700">0</text>
       <text x="292" y="368" text-anchor="middle" font-size="13" class="muted">Issues</text>
     
-      <rect class="drop-block" style="animation-delay:0.57s" x="367" y="322" width="58" height="15" rx="4" fill="#5A0D12"/>
-      <text class="fade-step txt" style="animation-delay:0.77s" x="396" y="312" text-anchor="middle" font-size="16" font-weight="700">0</text>
+      <rect class="drop-block" style="animation-delay:0.48s" x="367" y="322" width="58" height="15" rx="4" fill="#4C1D95"/>
+      <text class="fade-step txt" style="animation-delay:0.66s" x="396" y="312" text-anchor="middle" font-size="16" font-weight="700">0</text>
       <text x="396" y="368" text-anchor="middle" font-size="13" class="muted">Stars</text>
     
-      <rect class="drop-block" style="animation-delay:0.71s" x="471" y="322" width="58" height="15" rx="4" fill="#5A0D12"/><rect class="drop-block" style="animation-delay:0.77s" x="471" y="302" width="58" height="15" rx="4" fill="#5A0D12"/><rect class="drop-block" style="animation-delay:0.83s" x="471" y="282" width="58" height="15" rx="4" fill="#9A1218"/><rect class="drop-block" style="animation-delay:0.89s" x="471" y="262" width="58" height="15" rx="4" fill="#9A1218"/><rect class="drop-block" style="animation-delay:0.95s" x="471" y="242" width="58" height="15" rx="4" fill="#E1141A"/><rect class="drop-block" style="animation-delay:1.01s" x="471" y="222" width="58" height="15" rx="4" fill="#FF5A5E"/><rect class="drop-block" style="animation-delay:1.07s" x="471" y="202" width="58" height="15" rx="4" fill="#FF5A5E"/>
-      <text class="fade-step txt" style="animation-delay:1.21s" x="500" y="192" text-anchor="middle" font-size="16" font-weight="700">45</text>
+      <rect class="drop-block" style="animation-delay:0.60s" x="471" y="322" width="58" height="15" rx="4" fill="#4C1D95"/><rect class="drop-block" style="animation-delay:0.65s" x="471" y="302" width="58" height="15" rx="4" fill="#4C1D95"/><rect class="drop-block" style="animation-delay:0.70s" x="471" y="282" width="58" height="15" rx="4" fill="#7C3AED"/><rect class="drop-block" style="animation-delay:0.75s" x="471" y="262" width="58" height="15" rx="4" fill="#7C3AED"/><rect class="drop-block" style="animation-delay:0.80s" x="471" y="242" width="58" height="15" rx="4" fill="#DC2626"/><rect class="drop-block" style="animation-delay:0.85s" x="471" y="222" width="58" height="15" rx="4" fill="#FF1E2D"/><rect class="drop-block" style="animation-delay:0.90s" x="471" y="202" width="58" height="15" rx="4" fill="#FF1E2D"/>
+      <text class="fade-step txt" style="animation-delay:1.04s" x="500" y="192" text-anchor="middle" font-size="16" font-weight="700">45</text>
       <text x="500" y="368" text-anchor="middle" font-size="13" class="muted">Repos</text>
     
   

@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="630" height="216" viewBox="0 0 630 216" role="img">
   <defs>
-    
     <style>
       
     @font-face {
@@ -20,10 +19,9 @@
       text {
         font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       }
-      .card-bg { fill: #FBF3EC; stroke: #EAD3CC; stroke-width: 1.5; }
-      .txt { fill: #1E0B0C; }
-      .muted { fill: #7A5E5A; }
-      .accent { fill: #E1141A; }
+      .card-bg { fill: #050507; stroke: #3B1E5C; stroke-width: 1.5; }
+      .txt { fill: #FFFFFF; }
+      .muted { fill: #A99BC8; }
       .sq-pop {
         opacity: 1;
         transform: scale(1);
@@ -32,21 +30,21 @@
         animation: sqPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
       }
       @keyframes sqPop {
-        0% { opacity: 0; transform: scale(0.25); }
+        0% { opacity: 0; transform: scale(0.45); }
         6% { opacity: 1; transform: scale(1); }
-        76% { opacity: 1; transform: scale(1); }
-        86% { opacity: 0; transform: scale(0.25); }
-        100% { opacity: 0; transform: scale(0.25); }
+        82% { opacity: 1; transform: scale(1); }
+        91% { opacity: 0; transform: scale(0.45); }
+        100% { opacity: 0; transform: scale(0.45); }
       }
       .fade-step {
         opacity: 1;
-        animation: fadeStep 12s ease-out infinite both;
+        animation: fadeStep 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
       }
       @keyframes fadeStep {
         0% { opacity: 0; transform: translateY(6px); }
         6% { opacity: 1; transform: translateY(0); }
-        76% { opacity: 1; transform: translateY(0); }
-        86% { opacity: 0; transform: translateY(-4px); }
+        82% { opacity: 1; transform: translateY(0); }
+        91% { opacity: 0; transform: translateY(-4px); }
         100% { opacity: 0; transform: translateY(-4px); }
       }
       
@@ -55,38 +53,37 @@
           animation: none !important;
           transition: none !important;
         }
-        .sq-pop, .fade-step, .line-draw, .drop-block, .streak-hi, .sheen-bar {
+        .sq-pop, .fade-step, .line-draw, .drop-block, .streak-hi, .tile-pop, .name-sq {
           opacity: 1 !important;
           transform: none !important;
           stroke-dashoffset: 0 !important;
         }
-        .sheen-bar { opacity: 0 !important; }
       }
     </style>
   </defs>
   <rect class="card-bg" x="1" y="1" width="628" height="214" rx="16"/>
   
-    <g class="fade-step" style="animation-delay:0.57s">
-      <rect x="28" y="28" width="12" height="12" rx="3" fill="#E1141A"/>
-      <text x="50" y="39" font-size="18" font-weight="700" class="txt">psmoviz-hub</text>
-      <rect class="sq-pop" style="animation-delay:0.65s" x="594" y="28" width="11" height="11" rx="2.5" fill="#9A0B10"/><rect class="sq-pop" style="animation-delay:0.73s" x="578" y="28" width="11" height="11" rx="2.5" fill="#E1141A"/><rect class="sq-pop" style="animation-delay:0.81s" x="562" y="28" width="11" height="11" rx="2.5" fill="#F08A80"/><rect class="sq-pop" style="animation-delay:0.89s" x="546" y="28" width="11" height="11" rx="2.5" fill="#9A0B10"/><rect class="sq-pop" style="animation-delay:0.97s" x="530" y="28" width="11" height="11" rx="2.5" fill="#E1141A"/>
-      <text x="28" y="82" font-size="15" class="muted">Movie discovery and entertainment hub with responsive</text><text x="28" y="108" font-size="15" class="muted">UI.</text>
-      <circle cx="34" cy="171" r="6" fill="#3178C6"/>
+    <g class="fade-step" style="animation-delay:0.48s">
+      <rect x="28" y="28" width="12" height="12" rx="3" fill="#A855F7"/>
+      <text x="50" y="39" font-size="18" font-weight="700" class="txt">muzix</text>
+      <rect class="sq-pop" style="animation-delay:0.51s" x="594" y="28" width="11" height="11" rx="2.5" fill="#FF1E2D"/><rect class="sq-pop" style="animation-delay:0.57s" x="578" y="28" width="11" height="11" rx="2.5" fill="#DC2626"/><rect class="sq-pop" style="animation-delay:0.63s" x="562" y="28" width="11" height="11" rx="2.5" fill="#7C3AED"/><rect class="sq-pop" style="animation-delay:0.69s" x="546" y="28" width="11" height="11" rx="2.5" fill="#4C1D95"/><rect class="sq-pop" style="animation-delay:0.75s" x="530" y="28" width="11" height="11" rx="2.5" fill="#FF1E2D"/>
+      <text x="28" y="82" font-size="15" class="muted">Offline local music player for Android built with Expo &amp;</text><text x="28" y="108" font-size="15" class="muted">TypeScript.</text>
+      <circle cx="34" cy="171" r="6" fill="#A855F7"/>
       <text x="48" y="176" font-size="14" font-weight="700" class="txt">TypeScript</text>
       
       <g transform="translate(160, 158)">
-        <rect width="104" height="26" rx="6" fill="#F1E2DD" fill-opacity="0.55" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="52" y="17" text-anchor="middle" font-size="12" class="muted">TypeScript</text>
+        <rect width="54.8" height="26" rx="6" fill="#0D0A14" stroke="#3B1E5C" stroke-width="1"/>
+        <text x="27.4" y="17" text-anchor="middle" font-size="12" fill="#A99BC8">Expo</text>
       </g>
     
-      <g transform="translate(274, 158)">
-        <rect width="63" height="26" rx="6" fill="#F1E2DD" fill-opacity="0.55" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="31.5" y="17" text-anchor="middle" font-size="12" class="muted">Media</text>
+      <g transform="translate(224.8, 158)">
+        <rect width="120.39999999999999" height="26" rx="6" fill="#0D0A14" stroke="#3B1E5C" stroke-width="1"/>
+        <text x="60.199999999999996" y="17" text-anchor="middle" font-size="12" fill="#A99BC8">React Native</text>
       </g>
     
-      <g transform="translate(347, 158)">
-        <rect width="87.6" height="26" rx="6" fill="#F1E2DD" fill-opacity="0.55" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="43.8" y="17" text-anchor="middle" font-size="12" class="muted">Frontend</text>
+      <g transform="translate(355.2, 158)">
+        <rect width="79.39999999999999" height="26" rx="6" fill="#0D0A14" stroke="#3B1E5C" stroke-width="1"/>
+        <text x="39.699999999999996" y="17" text-anchor="middle" font-size="12" fill="#A99BC8">Android</text>
       </g>
     
     </g>

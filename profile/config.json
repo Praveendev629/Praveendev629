@@ -2,80 +2,80 @@
   "username": "Praveendev629",
   "header": {
     "name": "PRAVEEN",
-    "role": "Full stack developer building fast, modern web apps",
+    "role": "Full-Stack Web, Mobile (Expo) & AI App Developer",
     "location": "India",
     "avatar": "profile/avatar.jpg",
     "avatarCrop": {
-      "scale": 1.0,
+      "scale": 0.92,
       "offsetX": 0,
       "offsetY": -0.04
     }
   },
   "about": [
     {
-      "message": "shipping web apps & interactive full-stack tools",
-      "date": "today",
+      "message": "shipping SVCT-Portal (messmanagement) & smart-billing",
+      "date": "Dec 2026",
       "ref": "HEAD -> main"
     },
     {
-      "message": "building TypeScript interfaces & media experiences",
-      "date": "this week"
+      "message": "built PRAVIX AI across Next.js 15, Expo SDK 52 & Groq",
+      "date": "2026"
     },
     {
-      "message": "shipped messmanagement, smart-billing & muzix",
-      "date": "last month"
+      "message": "launched Soul of Medico AI, Chatzz & Muzix Android app",
+      "date": "2026"
     },
     {
-      "message": "init: started building & shipping on GitHub",
+      "message": "init: joined GitHub — 45 public repos & 595+ yearly contribs",
       "date": "Dec 2024"
     }
   ],
   "stack": [
-    { "name": "JavaScript", "icon": "javascript" },
     { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
     { "name": "React", "icon": "react" },
     { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Expo", "icon": "expo" },
     { "name": "Node.js", "icon": "nodedotjs" },
-    { "name": "Python", "icon": "python" },
+    { "name": "Express", "icon": "express" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "Framer Motion", "icon": "framer" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Docker", "icon": "docker" },
     { "name": "HTML5", "icon": "html5" },
     { "name": "CSS3", "icon": "css" },
-    { "name": "Tailwind CSS", "icon": "tailwindcss" },
-    { "name": "Vite", "icon": "vite" },
-    { "name": "PostgreSQL", "icon": "postgresql" },
-    { "name": "MongoDB", "icon": "mongodb" },
-    { "name": "Git", "icon": "git" },
-    { "name": "GitHub", "icon": "github" },
-    { "name": "Docker", "icon": "docker" },
-    { "name": "Figma", "icon": "figma" }
+    { "name": "Vercel", "icon": "vercel" }
   ],
   "projects": [
     {
-      "name": "messmanagement",
-      "url": "https://github.com/Praveendev629/messmanagement",
-      "description": "Streamlined mess and meal management system built with TypeScript.",
+      "name": "pravix-gpt",
+      "url": "https://github.com/Praveendev629/pravix-gpt",
+      "description": "Full-stack AI chat app built with Next.js 15, Expo SDK 52 & Groq.",
       "language": "TypeScript",
-      "tags": ["TypeScript", "Web App", "Management"]
+      "tags": ["Next.js", "Expo", "Groq AI"]
     },
     {
-      "name": "smart-billing",
-      "url": "https://github.com/Praveendev629/smart-billing",
-      "description": "Smart billing and invoice workflow automation built in JavaScript.",
+      "name": "soul-of-medico-ai",
+      "url": "https://github.com/Praveendev629/soul-of-medico-ai",
+      "description": "Free intelligent NEET mentor powered by React, Express & Llama 3.1.",
       "language": "JavaScript",
-      "tags": ["JavaScript", "Billing", "Automation"]
+      "tags": ["React", "Express", "Llama 3.1"]
+    },
+    {
+      "name": "chatzz",
+      "url": "https://github.com/Praveendev629/chatzz",
+      "description": "Full-stack messaging app with MongoDB, JWT auth & Cloudinary media.",
+      "language": "JavaScript",
+      "tags": ["MongoDB", "Express", "JWT"]
     },
     {
       "name": "muzix",
       "url": "https://github.com/Praveendev629/muzix",
-      "description": "Modern online music streaming and playlist experience.",
+      "description": "Offline local music player for Android built with Expo & TypeScript.",
       "language": "TypeScript",
-      "tags": ["TypeScript", "Music", "Streaming"]
-    },
-    {
-      "name": "psmoviz-hub",
-      "url": "https://github.com/Praveendev629/psmoviz-hub",
-      "description": "Movie discovery and entertainment hub with responsive UI.",
-      "language": "TypeScript",
-      "tags": ["TypeScript", "Media", "Frontend"]
+      "tags": ["Expo", "React Native", "Android"]
     }
   ],
   "links": [
@@ -87,37 +87,49 @@
     },
     {
       "label": "Repositories",
-      "handle": "Public Repos",
+      "handle": "45 Public Repos",
       "url": "https://github.com/Praveendev629?tab=repositories",
       "icon": "git"
     },
     {
-      "label": "Featured",
-      "handle": "messmanagement",
-      "url": "https://github.com/Praveendev629/messmanagement",
-      "icon": "typescript"
+      "label": "PRAVIX AI",
+      "handle": "Featured Project",
+      "url": "https://github.com/Praveendev629/pravix-gpt",
+      "icon": "nextdotjs"
     },
     {
-      "label": "Stars",
-      "handle": "Starred Repos",
-      "url": "https://github.com/Praveendev629?tab=stars",
-      "icon": "sparkles"
+      "label": "Medico AI",
+      "handle": "Pinned Project",
+      "url": "https://github.com/Praveendev629/soul-of-medico-ai",
+      "icon": "react"
     }
   ],
   "theme": {
-    "light": {
-      "card": "#FBF3EC",
-      "border": "#EAD3CC",
-      "text": "#1E0B0C",
-      "muted": "#7A5E5A",
-      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
-    },
     "dark": {
-      "card": "#140A0B",
-      "border": "#2E1A1C",
-      "text": "#FBF3EC",
-      "muted": "#A98F8B",
-      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+      "card": "#050507",
+      "surface": "#0D0A14",
+      "border": "#2E1A47",
+      "text": "#FFFFFF",
+      "muted": "#A99BC8",
+      "red": "#FF1E2D",
+      "redDark": "#991B1B",
+      "purple": "#9333EA",
+      "purpleBright": "#A855F7",
+      "purpleDark": "#4C1D95",
+      "squares": ["#14101C", "#4C1D95", "#7C3AED", "#DC2626", "#FF1E2D"]
+    },
+    "light": {
+      "card": "#050507",
+      "surface": "#0D0A14",
+      "border": "#3B1E5C",
+      "text": "#FFFFFF",
+      "muted": "#A99BC8",
+      "red": "#FF1E2D",
+      "redDark": "#991B1B",
+      "purple": "#9333EA",
+      "purpleBright": "#A855F7",
+      "purpleDark": "#4C1D95",
+      "squares": ["#14101C", "#4C1D95", "#7C3AED", "#DC2626", "#FF1E2D"]
     }
   }
 }
